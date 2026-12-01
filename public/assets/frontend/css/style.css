@@ -1,0 +1,42 @@
+/* DeshBarta – custom styles (Tailwind handles utilities) */
+:root{--paper:#faf8f4;--ink:#1f2328;--muted:#5b6170;--line:#e8e3d9;--brand:#9f1d2b;--card:#fff}
+html.dark{--paper:#14161a;--ink:#e6e3dc;--muted:#a3a7b0;--line:#2a2e35;--brand:#e0525f;--card:#1b1e23}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{background:var(--paper);color:var(--ink);font-size:calc(16px * var(--fs,1));transition:background .25s,color .25s}
+.font-bn{font-family:'Hind Siliguri',sans-serif}
+.card{background:var(--card);border:1px solid var(--line)}
+.line{border-color:var(--line)}.muted{color:var(--muted)}.brand{color:var(--brand)}.bg-brand{background:var(--brand)}
+.headline{font-family:'Merriweather',Georgia,serif;line-height:1.35;transition:color .15s}
+a:hover .headline,.headline:hover{color:var(--brand)}
+.sec-title{display:flex;align-items:center;gap:.6rem;font-family:'Merriweather',serif;font-weight:700;font-size:1.15rem;border-bottom:2px solid var(--line);padding-bottom:.5rem;margin-bottom:1rem;position:relative}
+.sec-title::before{content:"";width:6px;height:20px;background:var(--brand);border-radius:2px}
+.sec-title::after{content:"";position:absolute;left:0;bottom:-2px;width:72px;height:2px;background:var(--brand)}
+.img-wrap{overflow:hidden;background:#e7e2d8;border-radius:.5rem}
+.img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+a:hover .img-wrap img{transform:scale(1.05)}
+.ticker{display:flex;gap:3rem;white-space:nowrap;animation:tick 45s linear infinite}
+.ticker:hover{animation-play-state:paused}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.clamp-2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.clamp-3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.scroll-x{overflow-x:auto;scrollbar-width:none}.scroll-x::-webkit-scrollbar{display:none}
+.mega{visibility:hidden;opacity:0;transform:translateY(8px);transition:.2s}
+.has-mega:hover .mega,.has-mega:focus-within .mega{visibility:visible;opacity:1;transform:none}
+.prayer-card{background:linear-gradient(160deg,#14532d,#0f2a22 45%,#111c26)}
+.weather-head{background:linear-gradient(135deg,#1e1b4b,#3b2f6b 60%,#4c4a5c)}
+.tab-btn[aria-selected=true]{background:var(--brand);color:#fff}
+.prose-news p{margin:1.1rem 0;line-height:1.85;font-size:1.06rem}
+.prose-news h2{font-family:'Merriweather',serif;font-size:1.4rem;font-weight:700;margin:1.8rem 0 .6rem}
+.prose-news blockquote{border-left:4px solid var(--brand);padding:.5rem 1rem;font-style:italic;color:var(--muted);margin:1.5rem 0}
+#progress{transform-origin:left;transform:scaleX(0)}
+.skel{background:linear-gradient(90deg,#eee 25%,#f6f6f6 37%,#eee 63%);background-size:400% 100%;animation:sk 1.4s infinite}
+@keyframes sk{0%{background-position:100% 50%}100%{background-position:0 50%}}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{header,footer,aside,.no-print{display:none!important}}
+[data-prow].is-next{background:rgba(234,179,8,.08);box-shadow:inset 3px 0 0 #eab308}
+[data-prow].is-next .p-ico{background:#d4a72c;color:#1a1a1a}
+[data-prow].is-next .p-time{color:#fff;font-weight:700}
+/* Search: hide native clear button */
+input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
+#searchInput:focus,#pageQ:focus{outline:none;box-shadow:none}

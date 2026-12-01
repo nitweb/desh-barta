@@ -1,0 +1,1 @@
+Place self-hosted font files (woff2) here. By default fonts load from Google Fonts in index.html. To self-host: download Merriweather, Inter, Hind Siliguri woff2 files here and update assets/css/style.css @font-face.
