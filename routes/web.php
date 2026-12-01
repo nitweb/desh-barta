@@ -1,10 +1,15 @@
 <?php
 
+use App\Http\Controllers\frontend\FrontendController;
 use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/', [HomeController::class, 'Index'])->name('home');
+
+Route::get('/about-us', [FrontendController::class, 'AboutUs'])->name('about.us');
+
+Route::get('/contact-us', [FrontendController::class, 'ContactUs'])->name('contact.us');
 
 Route::get('/dashboard', function () {
     return view('dashboard');

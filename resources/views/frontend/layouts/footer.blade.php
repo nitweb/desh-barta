@@ -30,8 +30,8 @@
         <div>
             <h4 class="text-white font-semibold mb-3">Company</h4>
             <ul class="space-y-2">
-                <li><a href="about.html" class="hover:text-white">About Us</a></li>
-                <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+                <li><a href="{{ route('about.us') }}" class="hover:text-white">About Us</a></li>
+                <li><a href="{{ route('contact.us') }}" class="hover:text-white">Contact</a></li>
                 <li><a href="advertise.html" class="hover:text-white">Advertise</a></li>
                 <li><a href="about.html" class="hover:text-white">Careers</a></li>
                 <li><a href="privacy.html" class="hover:text-white">Privacy Policy</a></li>
