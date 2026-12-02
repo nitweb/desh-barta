@@ -49,3 +49,13 @@
 .np-short{width:60%}
 html.dark .skel{background:#262a31;animation:none}
 .np-status{text-align:center;font-size:.85rem;color:var(--muted);margin-top:1rem}
+/* SweetAlert2 – site theme */
+.swal2-popup.db-swal{background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:.6rem;font-family:Inter,system-ui,sans-serif}
+.swal2-title.db-swal-title{font-family:Merriweather,Georgia,serif;font-weight:900;font-size:1.4rem;color:var(--ink)}
+.swal2-html-container.db-swal-text{color:var(--muted);font-size:.95rem;line-height:1.6}
+.db-swal .swal2-icon.swal2-success,.db-swal .swal2-icon.swal2-info{border-color:var(--brand);color:var(--brand)}
+.db-swal .swal2-success-ring{border-color:rgba(159,29,43,.25)!important}
+.db-swal .swal2-success [class^=swal2-success-line]{background-color:var(--brand)!important}
+.db-swal [class^=swal2-success-circular-line],.db-swal .swal2-success-fix{background:transparent!important}
+.db-swal-btn{background:var(--brand);color:#fff;border-radius:.5rem;padding:.65rem 2.25rem;font-weight:600}
+.db-swal-btn:hover{filter:brightness(1.1)}

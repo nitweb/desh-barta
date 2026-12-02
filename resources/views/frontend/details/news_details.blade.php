@@ -121,12 +121,11 @@
             </section>
             <section class="mt-10 card rounded-2xl p-5 no-print">
                 <h2 class="sec-title">Comments (3)</h2>
-                <form class="space-y-3">
-                    <textarea rows="3" placeholder="Write a respectful comment…" class="w-full border line rounded-lg p-3 bg-transparent text-sm">
-    </textarea>
+                <form data-comment class="space-y-3">
+                    <textarea name="comment" required rows="3" placeholder="Write a respectful comment…" class="w-full border line rounded-lg p-3 bg-transparent text-sm"></textarea>
                     <div class="grid sm:grid-cols-2 gap-3">
-                        <input placeholder="Name" class="border line rounded-lg px-3 py-2 bg-transparent text-sm">
-                        <input type="email" placeholder="Email" class="border line rounded-lg px-3 py-2 bg-transparent text-sm">
+                        <input name="name" required placeholder="Name" class="border line rounded-lg px-3 py-2 bg-transparent text-sm">
+                        <input type="email" name="email" required placeholder="Email" class="border line rounded-lg px-3 py-2 bg-transparent text-sm">
                     </div>
                     <button class="bg-brand text-white rounded-lg px-5 py-2 text-sm font-semibold">Post Comment</button>
                 </form>
