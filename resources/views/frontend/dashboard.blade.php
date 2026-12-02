@@ -86,6 +86,7 @@
     <script src="{{ asset('assets/frontend/js/main.js') }}" defer></script>
 
     <script src="{{ asset('assets/frontend/js/news.js') }}" defer></script>
+    <script src="{{ asset('assets/frontend/js/lightbox.js') }}" defer></script>
 
     <script src="{{ asset('assets/frontend/vendor/sweetalert2.all.min.js') }}" defer></script>
     <script src="{{ asset('assets/frontend/js/alerts.js') }}" defer></script>

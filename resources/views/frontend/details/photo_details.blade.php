@@ -4,14 +4,16 @@
 
     @include('frontend.layouts.page_masthead', ['crumb' => 'Photo Stories', 'label' => 'In pictures', 'heading' => 'Photo Stories'])
 
-    <a href="#" class="np-hero">
-        <img src="https://picsum.photos/seed/plead/1200/600" alt="">
-        <div>
-            <p class="np-label">Photo of the day</p>
-            <h2>Winter morning on the Padma as boats set out through the fog</h2>
-        </div>
-    </a>
-    <div class="np-photos columns-1 sm:columns-2 lg:columns-3 gap-5 mt-6">
+    <div data-lightbox>
+        <a href="#" class="np-hero">
+            <img src="https://picsum.photos/seed/plead/1200/600" alt="">
+            <div>
+                <p class="np-label">Photo of the day</p>
+                <h2>Winter morning on the Padma as boats set out through the fog</h2>
+            </div>
+        </a>
+    </div>
+    <div data-lightbox class="np-photos columns-1 sm:columns-2 lg:columns-3 gap-5 mt-6">
         <a href="#" class="block mb-5 break-inside-avoid">
             <div class="img-wrap">
                 <img loading="lazy" src="https://picsum.photos/seed/pp0/600/400" alt="">

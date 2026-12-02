@@ -140,7 +140,7 @@
 
             <h2 class="sec-title"><a href="{{ route('photo.details') }}">Photo Gallery</a></h2>
 
-            <div data-slider class="relative img-wrap aspect-[16/9]">
+            <div data-slider data-lightbox class="relative img-wrap aspect-[16/9]">
 
                 <figure data-slide class="absolute inset-0">
                     <img loading="lazy" src="https://picsum.photos/seed/ph0/1200/675" alt="">
