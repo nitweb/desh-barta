@@ -5,7 +5,7 @@
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg0/800/450" alt="">
                 </div>
@@ -24,7 +24,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg1/800/450" alt="">
                 </div>
@@ -43,7 +43,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg2/800/450" alt="">
                 </div>
@@ -62,7 +62,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg3/800/450" alt="">
                 </div>
@@ -81,7 +81,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg4/800/450" alt="">
                 </div>
@@ -100,7 +100,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg5/800/450" alt="">
                 </div>
@@ -119,7 +119,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg6/800/450" alt="">
                 </div>
@@ -138,7 +138,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/lg7/800/450" alt="">
                 </div>

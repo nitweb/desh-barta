@@ -28,10 +28,14 @@
     </section>
 
     <section class="pg-section">
-        @include('frontend.pages.partials.head', ['kicker' => 'Coming soon', 'title' => 'News sections'])
+        @include('frontend.pages.partials.head', ['kicker' => 'Explore', 'title' => 'News pages'])
         <ul class="pg-chips">
-            @foreach (['Bangladesh', 'Politics', 'Business', 'World', 'Sports', 'Entertainment', 'Opinion', 'Technology', 'Lifestyle', 'Video', 'Photo', 'E-Paper', 'Archive'] as $name)
-                <li>{{ $name }}</li>
+            @foreach ([
+                'Category' => 'category.details', 'News Details' => 'news.details', 'Tag' => 'tag.details', 'Author' => 'author.details',
+                'Video' => 'video.details', 'Photo' => 'photo.details', 'E-Paper' => 'epaper.details', 'Weather' => 'weather.details',
+                'Markets' => 'markets.details', 'Search' => 'search', 'Archive' => 'archive',
+            ] as $name => $route)
+                <li><a href="{{ route($route) }}">{{ $name }}</a></li>
             @endforeach
         </ul>
     </section>

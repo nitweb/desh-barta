@@ -48,6 +48,9 @@
 
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-brand text-white px-3 py-2 rounded">Skip to content</a>
 
+    {{-- Reading Progress (news details) --}}
+    @yield('frontend_progress')
+
     {{-- Header Section --}}
     @include('frontend.layouts.header')
 

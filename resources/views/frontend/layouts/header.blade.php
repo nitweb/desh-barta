@@ -22,14 +22,14 @@
 
             <div class="flex items-center gap-3">
 
-                <a href="epaper.html" class="hidden sm:inline-flex items-center gap-1 hover:text-[var(--brand)]">
+                <a href="{{ route('epaper.details') }}" class="hidden sm:inline-flex items-center gap-1 hover:text-[var(--brand)]">
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M4 4h12v16H6a2 2 0 0 1-2-2V4Zm12 4h4v10a2 2 0 0 1-2 2M8 8h4M8 12h4M8 16h4" />
                     </svg>
                     E-Paper
                 </a>
 
-                <a href="archive.html" class="hidden sm:inline hover:text-[var(--brand)]">Archive</a>
+                <a href="{{ route('archive') }}" class="hidden sm:inline hover:text-[var(--brand)]">Archive</a>
 
                 <a href="#" class="font-bn hover:text-[var(--brand)]">বাংলা</a>
 
@@ -45,7 +45,7 @@
                     </svg>
                 </button>
 
-                <a href="login.html" class="hidden sm:inline font-semibold text-[var(--ink)]">Sign in</a>
+                <a href="{{ route('login') }}" class="hidden sm:inline font-semibold text-[var(--ink)]">Sign in</a>
 
             </div>
 
@@ -56,7 +56,7 @@
     <!-- Masthead -->
     <div class="max-w-site mx-auto px-4 py-4 md:py-5 flex items-center justify-center">
 
-        <a href="index.html" class="flex flex-col items-center mx-auto">
+        <a href="{{ route('home') }}" class="flex flex-col items-center mx-auto">
 
             <img src="{{ asset('assets/frontend/images/logo.svg') }}" alt="DeshBarta" width="230" height="50" class="h-10 md:h-12 w-auto dark:invert-[.1] dark:brightness-150">
 

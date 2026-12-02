@@ -3,11 +3,11 @@
     <section data-reveal>
 
         <h2 class="sec-title">
-            <a href="category.html">Politics</a>
+            <a href="{{ route('category.details') }}">Politics</a>
         </h2>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/cbPolitics/800/450" alt="">
                 </div>
@@ -29,24 +29,24 @@
         <ul class="mt-3">
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Govt to award laptops to 1,500 top SSC achievers</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Govt to award laptops to 1,500 top SSC achievers</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">New textbooks to reach students by January 1</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">New textbooks to reach students by January 1</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Tigers clinch thriller to level series against New Zealand</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Tigers clinch thriller to level series against New Zealand</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Air quality worsens as dry season begins</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Air quality worsens as dry season begins</a>
             </li>
 
         </ul>
 
-        <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+        <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
             More news
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14m-6-6 6 6-6 6" />
@@ -58,11 +58,11 @@
     <section data-reveal>
 
         <h2 class="sec-title">
-            <a href="category.html">Sports</a>
+            <a href="{{ route('category.details') }}">Sports</a>
         </h2>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/cbSports/800/450" alt="">
                 </div>
@@ -84,24 +84,24 @@
         <ul class="mt-3">
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Dhaka metro rail extends service hours from next month</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Dhaka metro rail extends service hours from next month</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Remittance inflow hits record high in November</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Remittance inflow hits record high in November</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Tech startups draw $90m in fresh investment this year</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Tech startups draw $90m in fresh investment this year</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Flash floods hit northern districts, thousands stranded</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Flash floods hit northern districts, thousands stranded</a>
             </li>
 
         </ul>
 
-        <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+        <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
             More news
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14m-6-6 6 6-6 6" />
@@ -113,11 +113,11 @@
     <section data-reveal>
 
         <h2 class="sec-title">
-            <a href="category.html">Entertainment</a>
+            <a href="{{ route('category.details') }}">Entertainment</a>
         </h2>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/cbEntertainment/800/450" alt="">
                 </div>
@@ -139,24 +139,24 @@
         <ul class="mt-3">
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">RMG minimum wage board to hold meeting today</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">RMG minimum wage board to hold meeting today</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Universities launch joint AI research centre</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Universities launch joint AI research centre</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Bangladesh, Singapore sign MoU on carbon market cooperation</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Bangladesh, Singapore sign MoU on carbon market cooperation</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Tigers clinch thriller to level series against New Zealand</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Tigers clinch thriller to level series against New Zealand</a>
             </li>
 
         </ul>
 
-        <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+        <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
             More news
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14m-6-6 6 6-6 6" />
@@ -168,11 +168,11 @@
     <section data-reveal>
 
         <h2 class="sec-title">
-            <a href="category.html">Tech</a>
+            <a href="{{ route('category.details') }}">Tech</a>
         </h2>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/cbTech/800/450" alt="">
                 </div>
@@ -194,24 +194,24 @@
         <ul class="mt-3">
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Hilsa production rises 8% thanks to ban season</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Hilsa production rises 8% thanks to ban season</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Experts call for stronger climate finance at COP31</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Experts call for stronger climate finance at COP31</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Flash floods hit northern districts, thousands stranded</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Flash floods hit northern districts, thousands stranded</a>
             </li>
 
             <li class="py-2.5 border-b line last:border-0">
-                <a href="single.html" class="headline text-sm font-medium clamp-2">Bangla film wins award at Busan festival</a>
+                <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Bangla film wins award at Busan festival</a>
             </li>
 
         </ul>
 
-        <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+        <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
             More news
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14m-6-6 6 6-6 6" />

@@ -41,4 +41,14 @@ class FrontendController extends Controller
     {
         return view('frontend.pages.sitemap');
     } // End Method
+
+    public function Search()
+    {
+        return view('frontend.pages.search');
+    } // End Method
+
+    public function Archive()
+    {
+        return view('frontend.pages.archive');
+    } // End Method
 }

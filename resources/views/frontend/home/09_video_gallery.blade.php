@@ -5,12 +5,12 @@
             <span class="w-1.5 h-5 bg-brand rounded"></span>
             Video Gallery
         </h2>
-        <a href="video.html" class="text-sm text-gray-300 hover:text-white">View all →</a>
+        <a href="{{ route('video.details') }}" class="text-sm text-gray-300 hover:text-white">View all →</a>
     </div>
 
     <div class="grid lg:grid-cols-3 gap-5">
 
-        <a href="video.html" class="lg:col-span-2 group relative block img-wrap aspect-video">
+        <a href="{{ route('video.details') }}" class="lg:col-span-2 group relative block img-wrap aspect-video">
             <img loading="lazy" src="https://picsum.photos/seed/vid0/1000/560" alt="">
             <span class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></span>
             <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-brand grid place-items-center group-hover:scale-110 transition">
@@ -23,7 +23,7 @@
 
         <div class="space-y-4">
 
-            <a href="video.html" class="flex gap-3 group">
+            <a href="{{ route('video.details') }}" class="flex gap-3 group">
                 <div class="relative img-wrap w-36 aspect-video shrink-0">
                     <img loading="lazy" src="https://picsum.photos/seed/vid1/300/170" alt="">
                     <span class="absolute bottom-1 right-1 bg-black/70 text-[10px] px-1 rounded">03:11</span>
@@ -31,7 +31,7 @@
                 <h3 class="text-sm font-semibold leading-snug group-hover:text-red-300 clamp-3">Experts call for stronger climate finance at COP31</h3>
             </a>
 
-            <a href="video.html" class="flex gap-3 group">
+            <a href="{{ route('video.details') }}" class="flex gap-3 group">
                 <div class="relative img-wrap w-36 aspect-video shrink-0">
                     <img loading="lazy" src="https://picsum.photos/seed/vid2/300/170" alt="">
                     <span class="absolute bottom-1 right-1 bg-black/70 text-[10px] px-1 rounded">04:12</span>
@@ -39,7 +39,7 @@
                 <h3 class="text-sm font-semibold leading-snug group-hover:text-red-300 clamp-3">Bangla film wins award at Busan festival</h3>
             </a>
 
-            <a href="video.html" class="flex gap-3 group">
+            <a href="{{ route('video.details') }}" class="flex gap-3 group">
                 <div class="relative img-wrap w-36 aspect-video shrink-0">
                     <img loading="lazy" src="https://picsum.photos/seed/vid3/300/170" alt="">
                     <span class="absolute bottom-1 right-1 bg-black/70 text-[10px] px-1 rounded">05:13</span>
@@ -47,7 +47,7 @@
                 <h3 class="text-sm font-semibold leading-snug group-hover:text-red-300 clamp-3">New textbooks to reach students by January 1</h3>
             </a>
 
-            <a href="video.html" class="flex gap-3 group">
+            <a href="{{ route('video.details') }}" class="flex gap-3 group">
                 <div class="relative img-wrap w-36 aspect-video shrink-0">
                     <img loading="lazy" src="https://picsum.photos/seed/vid4/300/170" alt="">
                     <span class="absolute bottom-1 right-1 bg-black/70 text-[10px] px-1 rounded">06:14</span>

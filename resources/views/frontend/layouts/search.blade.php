@@ -5,7 +5,7 @@
 
     <div class="relative mx-auto w-full max-w-3xl sm:mt-[8vh] h-full sm:h-auto sm:max-h-[82vh] flex flex-col sm:rounded-2xl shadow-2xl overflow-hidden" style="background:var(--card)">
 
-        <form id="searchForm" action="search.html" data-endpoint="{{ asset('assets/frontend/data/search.json') }}" class="flex items-center gap-3 px-4 sm:px-5 border-b line" autocomplete="off">
+        <form id="searchForm" action="{{ route('search') }}" data-endpoint="{{ asset('assets/frontend/data/search.json') }}" class="flex items-center gap-3 px-4 sm:px-5 border-b line" autocomplete="off">
 
             <svg class="w-5 h-5 muted shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
@@ -76,7 +76,7 @@
                 <kbd class="border line rounded px-1">Esc</kbd>
                 close
             </span>
-            <a id="searchAll" href="search.html" class="brand font-semibold">View all results →</a>
+            <a id="searchAll" href="{{ route('search') }}" class="brand font-semibold">View all results →</a>
         </div>
 
     </div>

@@ -5,13 +5,13 @@
         <section data-reveal>
 
             <h2 class="sec-title">
-                <a href="category.html">Bangladesh</a>
+                <a href="{{ route('category.details') }}">Bangladesh</a>
             </h2>
 
             <div class="grid md:grid-cols-2 gap-6">
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/bd0/800/450" alt="">
                         </div>
@@ -33,7 +33,7 @@
                 <div>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-32 h-20 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/bd1/240/160" alt="">
                             </div>
@@ -53,7 +53,7 @@
                     </article>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-32 h-20 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/bd2/240/160" alt="">
                             </div>
@@ -73,7 +73,7 @@
                     </article>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-32 h-20 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/bd3/240/160" alt="">
                             </div>
@@ -93,7 +93,7 @@
                     </article>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-32 h-20 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/bd4/240/160" alt="">
                             </div>
@@ -116,7 +116,7 @@
 
             </div>
 
-            <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+            <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
                 More news
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14m-6-6 6 6-6 6" />
@@ -152,20 +152,20 @@
                 <option>Select District</option>
             </select>
 
-            <a href="category.html" class="bg-brand text-white rounded-lg px-5 py-2 text-sm font-semibold text-center">Search</a>
+            <a href="{{ route('category.details') }}" class="bg-brand text-white rounded-lg px-5 py-2 text-sm font-semibold text-center">Search</a>
 
         </section>
 
         <section data-reveal>
 
             <h2 class="sec-title">
-                <a href="category.html">Business</a>
+                <a href="{{ route('category.details') }}">Business</a>
             </h2>
 
             <div class="grid md:grid-cols-3 gap-5">
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/bz0/800/450" alt="">
                         </div>
@@ -185,7 +185,7 @@
                 </article>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/bz1/800/450" alt="">
                         </div>
@@ -204,7 +204,7 @@
                 </article>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/bz2/800/450" alt="">
                         </div>
@@ -227,7 +227,7 @@
             <div class="grid md:grid-cols-2 gap-x-6 mt-3">
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/bzr0/240/160" alt="">
                         </div>
@@ -247,7 +247,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/bzr1/240/160" alt="">
                         </div>
@@ -267,7 +267,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/bzr2/240/160" alt="">
                         </div>
@@ -287,7 +287,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/bzr3/240/160" alt="">
                         </div>
@@ -308,7 +308,7 @@
 
             </div>
 
-            <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+            <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
                 More news
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14m-6-6 6 6-6 6" />
@@ -320,7 +320,7 @@
         <section data-reveal>
 
             <h2 class="sec-title">
-                <a href="category.html">World</a>
+                <a href="{{ route('category.details') }}">World</a>
             </h2>
 
             <div class="grid md:grid-cols-5 gap-6">
@@ -328,7 +328,7 @@
                 <div class="md:col-span-3">
 
                     <article data-reveal>
-                        <a href="single.html" class="group block">
+                        <a href="{{ route('news.details') }}" class="group block">
                             <div class="img-wrap aspect-[16/9]">
                                 <img loading="lazy" src="https://picsum.photos/seed/w0/800/450" alt="">
                             </div>
@@ -352,7 +352,7 @@
                 <div class="md:col-span-2">
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-24 h-16 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/w1/240/160" alt="">
                             </div>
@@ -372,7 +372,7 @@
                     </article>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-24 h-16 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/w2/240/160" alt="">
                             </div>
@@ -392,7 +392,7 @@
                     </article>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-24 h-16 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/w3/240/160" alt="">
                             </div>
@@ -412,7 +412,7 @@
                     </article>
 
                     <article class="py-3 border-b line last:border-0">
-                        <a href="single.html" class="flex gap-3 group">
+                        <a href="{{ route('news.details') }}" class="flex gap-3 group">
                             <div class="img-wrap w-24 h-16 shrink-0">
                                 <img loading="lazy" src="https://picsum.photos/seed/w4/240/160" alt="">
                             </div>
@@ -435,7 +435,7 @@
 
             </div>
 
-            <a href="category.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
+            <a href="{{ route('category.details') }}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold brand hover:gap-2.5 transition-all">
                 More news
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14m-6-6 6 6-6 6" />
@@ -611,7 +611,7 @@
 
             <div class="flex justify-between px-4 py-3 border-t line text-xs">
                 <span class="muted">Source: BMD</span>
-                <a href="weather.html" class="font-semibold">See All →</a>
+                <a href="{{ route('weather.details') }}" class="font-semibold">See All →</a>
             </div>
 
         </section>
@@ -620,11 +620,11 @@
 
             <h3 class="sec-title !text-base">Today's E-Paper</h3>
 
-            <a href="epaper.html" class="block img-wrap aspect-[3/4] max-w-[200px] mx-auto shadow">
+            <a href="{{ route('epaper.details') }}" class="block img-wrap aspect-[3/4] max-w-[200px] mx-auto shadow">
                 <img loading="lazy" src="https://picsum.photos/seed/epaper/300/400" alt="E-paper front page">
             </a>
 
-            <a href="epaper.html" class="mt-3 inline-block text-sm font-semibold brand">Read E-Paper →</a>
+            <a href="{{ route('epaper.details') }}" class="mt-3 inline-block text-sm font-semibold brand">Read E-Paper →</a>
 
         </section>
 

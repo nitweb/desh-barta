@@ -1,5 +1,7 @@
 /* DeshBarta – main.js (vanilla, no deps) */
 (function(){
+const BASE=document.currentScript.src.replace(/js\/main\.js.*$/,'');
+window.DB_PLACEHOLDER=BASE+'images/placeholder.svg';
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 // Theme
@@ -31,7 +33,7 @@ addEventListener('scroll',()=>{const y=scrollY;hdr&&hdr.classList.toggle('shadow
  if(pg&&art){const r=art.getBoundingClientRect();pg.style.transform=`scaleX(${Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))})`}},{passive:true});
 btt&&(btt.onclick=()=>scrollTo({top:0}));
 // Image fallback
-$$('img').forEach(i=>i.addEventListener('error',()=>{i.src='assets/images/placeholder.svg'},{once:true}));
+$$('img').forEach(i=>i.addEventListener('error',()=>{i.src=window.DB_PLACEHOLDER},{once:true}));
 // Slider (photo gallery)
 $$('[data-slider]').forEach(s=>{const sl=$$('[data-slide]',s),dots=$$('[data-dot]',s);let i=0;const go=n=>{i=(n+sl.length)%sl.length;sl.forEach((x,k)=>x.classList.toggle('hidden',k!==i));dots.forEach((x,k)=>x.classList.toggle('bg-white',k===i))};
  $('[data-prev]',s).onclick=()=>go(i-1);$('[data-next]',s).onclick=()=>go(i+1);dots.forEach((x,k)=>x.onclick=()=>go(k));setInterval(()=>go(i+1),6000);go(0)});
@@ -77,7 +79,7 @@ async function fetchResults(endpoint,q,cat,signal){
   return (await r.json()).data||[];
 }
 const cardHTML=(x,q,big)=>`<a href="${esc(x.url)}" data-result class="group flex gap-3 sm:gap-4 p-2.5 sm:p-3 rounded-xl border line hover:border-[var(--brand)] hover:shadow-md transition outline-none focus:border-[var(--brand)] aria-selected:border-[var(--brand)] aria-selected:bg-black/[.03] dark:aria-selected:bg-white/5" style="background:var(--card)">
- <div class="img-wrap shrink-0 ${big?'w-32 sm:w-44':'w-24 sm:w-32'} aspect-[4/3] !rounded-lg"><img loading="lazy" src="${esc(x.image)}" alt="" onerror="this.src='assets/images/placeholder.svg'"></div>
+ <div class="img-wrap shrink-0 ${big?'w-32 sm:w-44':'w-24 sm:w-32'} aspect-[4/3] !rounded-lg"><img loading="lazy" src="${esc(x.image)}" alt="" onerror="this.onerror=null;this.src=window.DB_PLACEHOLDER"></div>
  <div class="min-w-0 flex-1 flex flex-col">
   <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider brand">${esc(x.category)}</span>
   <h3 class="headline font-bold text-sm sm:text-base mt-0.5 clamp-2">${hl(x.title,q)}</h3>
@@ -97,7 +99,7 @@ if(form){
  const renderRecent=()=>{const r=store.get();$('#recentWrap').classList.toggle('hidden',!r.length);$('#recentList').innerHTML=r.map(t=>`<button type="button" data-q="${esc(t)}" class="px-3 py-1.5 rounded-full border line text-sm hover:border-[var(--brand)]">🕘 ${esc(t)}</button>`).join('')};
  const saveRecent=q=>{if(q.length<2)return;store.set([q,...store.get().filter(x=>x!==q)].slice(0,6))};
  async function run(){
-  const q=input.value.trim();all.href='search.html?q='+encodeURIComponent(q);sel=-1;
+  const q=input.value.trim();all.href=form.getAttribute('action')+'?q='+encodeURIComponent(q);sel=-1;
   if(q.length<2){list.innerHTML='';idle.classList.remove('hidden');renderRecent();return}
   idle.classList.add('hidden');list.innerHTML=skel(3);spin.classList.remove('hidden');
   ctrl&&ctrl.abort();ctrl=new AbortController();

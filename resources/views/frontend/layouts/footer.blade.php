@@ -18,12 +18,12 @@
         <div>
             <h4 class="text-white font-semibold mb-3">Sections</h4>
             <ul class="space-y-2">
-                <li><a href="category.html" class="hover:text-white">Bangladesh</a></li>
-                <li><a href="category.html" class="hover:text-white">Politics</a></li>
-                <li><a href="category.html" class="hover:text-white">Business</a></li>
-                <li><a href="category.html" class="hover:text-white">World</a></li>
-                <li><a href="category.html" class="hover:text-white">Sports</a></li>
-                <li><a href="category.html" class="hover:text-white">Entertainment</a></li>
+                <li><a href="{{ route('category.details') }}" class="hover:text-white">Bangladesh</a></li>
+                <li><a href="{{ route('category.details') }}" class="hover:text-white">Politics</a></li>
+                <li><a href="{{ route('category.details') }}" class="hover:text-white">Business</a></li>
+                <li><a href="{{ route('category.details') }}" class="hover:text-white">World</a></li>
+                <li><a href="{{ route('category.details') }}" class="hover:text-white">Sports</a></li>
+                <li><a href="{{ route('category.details') }}" class="hover:text-white">Entertainment</a></li>
             </ul>
         </div>
 

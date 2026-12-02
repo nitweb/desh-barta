@@ -6,7 +6,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi0/800/450" alt="">
                     </div>
@@ -27,7 +27,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi1/800/450" alt="">
                     </div>
@@ -48,7 +48,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi2/800/450" alt="">
                     </div>
@@ -69,7 +69,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi3/800/450" alt="">
                     </div>
@@ -90,7 +90,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi4/800/450" alt="">
                     </div>
@@ -111,7 +111,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi5/800/450" alt="">
                     </div>
@@ -132,7 +132,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi6/800/450" alt="">
                     </div>
@@ -153,7 +153,7 @@
 
         <div class="w-64 shrink-0 snap-start">
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/mi7/800/450" alt="">
                     </div>

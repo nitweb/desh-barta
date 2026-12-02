@@ -3,7 +3,7 @@
     <div class="lg:col-span-3 order-2 lg:order-1 space-y-5 lg:border-r line lg:pr-6">
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/hl0/800/450" alt="">
                 </div>
@@ -22,7 +22,7 @@
         </article>
 
         <article data-reveal>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
                     <img loading="lazy" src="https://picsum.photos/seed/hl1/800/450" alt="">
                 </div>
@@ -41,9 +41,9 @@
         </article>
 
         <ul>
-            <li class="py-2.5 border-b line last:border-0"><a href="single.html" class="headline text-sm font-medium clamp-2">Hilsa production rises 8% thanks to ban season</a></li>
-            <li class="py-2.5 border-b line last:border-0"><a href="single.html" class="headline text-sm font-medium clamp-2">Exports to EU rise 12% despite global slowdown</a></li>
-            <li class="py-2.5 border-b line last:border-0"><a href="single.html" class="headline text-sm font-medium clamp-2">Chattogram port handles record container volume</a></li>
+            <li class="py-2.5 border-b line last:border-0"><a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Hilsa production rises 8% thanks to ban season</a></li>
+            <li class="py-2.5 border-b line last:border-0"><a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Exports to EU rise 12% despite global slowdown</a></li>
+            <li class="py-2.5 border-b line last:border-0"><a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Chattogram port handles record container volume</a></li>
         </ul>
 
     </div>
@@ -51,7 +51,7 @@
     <div class="lg:col-span-6 order-1 lg:order-2">
 
         <article>
-            <a href="single.html" class="group block">
+            <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/10]">
                     <img src="https://picsum.photos/seed/lead/1200/750" alt="" fetchpriority="high">
                 </div>
@@ -73,7 +73,7 @@
         <div class="grid sm:grid-cols-2 gap-5 mt-6 pt-6 border-t line">
 
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/s1/800/450" alt="">
                     </div>
@@ -92,7 +92,7 @@
             </article>
 
             <article data-reveal>
-                <a href="single.html" class="group block">
+                <a href="{{ route('news.details') }}" class="group block">
                     <div class="img-wrap aspect-[16/9]">
                         <img loading="lazy" src="https://picsum.photos/seed/s2/800/450" alt="">
                     </div>
@@ -126,7 +126,7 @@
             <div id="tLatest" class="px-4 max-h-[460px] overflow-y-auto">
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt0/240/160" alt="">
                         </div>
@@ -146,7 +146,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt1/240/160" alt="">
                         </div>
@@ -166,7 +166,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt2/240/160" alt="">
                         </div>
@@ -186,7 +186,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt3/240/160" alt="">
                         </div>
@@ -206,7 +206,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt4/240/160" alt="">
                         </div>
@@ -226,7 +226,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt5/240/160" alt="">
                         </div>
@@ -246,7 +246,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt6/240/160" alt="">
                         </div>
@@ -266,7 +266,7 @@
                 </article>
 
                 <article class="py-3 border-b line last:border-0">
-                    <a href="single.html" class="flex gap-3 group">
+                    <a href="{{ route('news.details') }}" class="flex gap-3 group">
                         <div class="img-wrap w-24 h-16 shrink-0">
                             <img loading="lazy" src="https://picsum.photos/seed/lt7/240/160" alt="">
                         </div>
@@ -288,42 +288,42 @@
 
             <div id="tPopular" class="hidden px-4">
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">1</span>
                     <h3 class="headline text-sm font-semibold">Padma bridge toll collection crosses Tk 2,500cr</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">2</span>
                     <h3 class="headline text-sm font-semibold">Chattogram port handles record container volume</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">3</span>
                     <h3 class="headline text-sm font-semibold">Dhaka metro rail extends service hours from next month</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">4</span>
                     <h3 class="headline text-sm font-semibold">Chattogram port handles record container volume</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">5</span>
                     <h3 class="headline text-sm font-semibold">Chattogram port handles record container volume</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">6</span>
                     <h3 class="headline text-sm font-semibold">RMG minimum wage board to hold meeting today</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">7</span>
                     <h3 class="headline text-sm font-semibold">Dhaka metro rail extends service hours from next month</h3>
                 </a>
 
-                <a href="single.html" class="flex gap-3 py-3 border-b line last:border-0 group">
+                <a href="{{ route('news.details') }}" class="flex gap-3 py-3 border-b line last:border-0 group">
                     <span class="font-serif text-3xl font-black text-black/10 dark:text-white/15 w-8">8</span>
                     <h3 class="headline text-sm font-semibold">Padma bridge toll collection crosses Tk 2,500cr</h3>
                 </a>

@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Frontend\DetailsController;
 use App\Http\Controllers\Frontend\FrontendController;
 use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\ProfileController;
@@ -20,6 +21,28 @@ Route::get('/privacy-policy', [FrontendController::class, 'PrivacyPolicy'])->nam
 Route::get('/terms-of-use', [FrontendController::class, 'TermsOfUse'])->name('terms.of.use');
 
 Route::get('/sitemap', [FrontendController::class, 'Sitemap'])->name('sitemap');
+
+Route::get('/search', [FrontendController::class, 'Search'])->name('search');
+
+Route::get('/archive', [FrontendController::class, 'Archive'])->name('archive');
+
+Route::get('/news-details', [DetailsController::class, 'NewsDetails'])->name('news.details');
+
+Route::get('/category-details', [DetailsController::class, 'CategoryDetails'])->name('category.details');
+
+Route::get('/tag-details', [DetailsController::class, 'TagDetails'])->name('tag.details');
+
+Route::get('/author-details', [DetailsController::class, 'AuthorDetails'])->name('author.details');
+
+Route::get('/video-details', [DetailsController::class, 'VideoDetails'])->name('video.details');
+
+Route::get('/photo-details', [DetailsController::class, 'PhotoDetails'])->name('photo.details');
+
+Route::get('/epaper-details', [DetailsController::class, 'EpaperDetails'])->name('epaper.details');
+
+Route::get('/weather-details', [DetailsController::class, 'WeatherDetails'])->name('weather.details');
+
+Route::get('/markets-details', [DetailsController::class, 'MarketsDetails'])->name('markets.details');
 
 Route::get('/dashboard', function () {
     return view('dashboard');

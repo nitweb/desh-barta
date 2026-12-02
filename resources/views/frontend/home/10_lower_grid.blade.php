@@ -7,11 +7,11 @@
             <section data-reveal>
 
                 <h2 class="sec-title">
-                    <a href="category.html">Education</a>
+                    <a href="{{ route('category.details') }}">Education</a>
                 </h2>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/lcEducation/800/450" alt="">
                         </div>
@@ -32,15 +32,15 @@
                 <ul class="mt-2">
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Bangladesh, Singapore sign MoU on carbon market cooperation</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Bangladesh, Singapore sign MoU on carbon market cooperation</a>
                     </li>
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Tigers clinch thriller to level series against New Zealand</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Tigers clinch thriller to level series against New Zealand</a>
                     </li>
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Flash floods hit northern districts, thousands stranded</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Flash floods hit northern districts, thousands stranded</a>
                     </li>
 
                 </ul>
@@ -50,11 +50,11 @@
             <section data-reveal>
 
                 <h2 class="sec-title">
-                    <a href="category.html">Health</a>
+                    <a href="{{ route('category.details') }}">Health</a>
                 </h2>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/lcHealth/800/450" alt="">
                         </div>
@@ -75,15 +75,15 @@
                 <ul class="mt-2">
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Padma bridge toll collection crosses Tk 2,500cr</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Padma bridge toll collection crosses Tk 2,500cr</a>
                     </li>
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Govt unveils Tk 14,000cr plan to modernise agriculture</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Govt unveils Tk 14,000cr plan to modernise agriculture</a>
                     </li>
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Universities launch joint AI research centre</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Universities launch joint AI research centre</a>
                     </li>
 
                 </ul>
@@ -93,11 +93,11 @@
             <section data-reveal>
 
                 <h2 class="sec-title">
-                    <a href="category.html">Environment</a>
+                    <a href="{{ route('category.details') }}">Environment</a>
                 </h2>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/lcEnvironment/800/450" alt="">
                         </div>
@@ -118,15 +118,15 @@
                 <ul class="mt-2">
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Experts call for stronger climate finance at COP31</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Experts call for stronger climate finance at COP31</a>
                     </li>
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Tech startups draw $90m in fresh investment this year</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Tech startups draw $90m in fresh investment this year</a>
                     </li>
 
                     <li class="py-2.5 border-b line last:border-0">
-                        <a href="single.html" class="headline text-sm font-medium clamp-2">Govt unveils Tk 14,000cr plan to modernise agriculture</a>
+                        <a href="{{ route('news.details') }}" class="headline text-sm font-medium clamp-2">Govt unveils Tk 14,000cr plan to modernise agriculture</a>
                     </li>
 
                 </ul>
@@ -138,7 +138,7 @@
         <!-- Photo gallery slider -->
         <section data-reveal>
 
-            <h2 class="sec-title"><a href="photo.html">Photo Gallery</a></h2>
+            <h2 class="sec-title"><a href="{{ route('photo.details') }}">Photo Gallery</a></h2>
 
             <div data-slider class="relative img-wrap aspect-[16/9]">
 
@@ -185,12 +185,12 @@
 
         <section data-reveal>
 
-            <h2 class="sec-title"><a href="category.html">Lifestyle</a></h2>
+            <h2 class="sec-title"><a href="{{ route('category.details') }}">Lifestyle</a></h2>
 
             <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/ls0/800/450" alt="">
                         </div>
@@ -208,7 +208,7 @@
                 </article>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/ls1/800/450" alt="">
                         </div>
@@ -227,7 +227,7 @@
                 </article>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/ls2/800/450" alt="">
                         </div>
@@ -246,7 +246,7 @@
                 </article>
 
                 <article data-reveal>
-                    <a href="single.html" class="group block">
+                    <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
                             <img loading="lazy" src="https://picsum.photos/seed/ls3/800/450" alt="">
                         </div>
@@ -276,7 +276,7 @@
 
             <div class="flex justify-between items-center mb-2">
                 <h3 class="font-bold flex items-center gap-2">📈 Live Market Prices</h3>
-                <a href="markets.html" class="text-xs font-semibold">All →</a>
+                <a href="{{ route('markets.details') }}" class="text-xs font-semibold">All →</a>
             </div>
 
             <ul>
