@@ -32,11 +32,11 @@
             <ul class="space-y-2">
                 <li><a href="{{ route('about.us') }}" class="hover:text-white">About Us</a></li>
                 <li><a href="{{ route('contact.us') }}" class="hover:text-white">Contact</a></li>
-                <li><a href="advertise.html" class="hover:text-white">Advertise</a></li>
-                <li><a href="about.html" class="hover:text-white">Careers</a></li>
-                <li><a href="privacy.html" class="hover:text-white">Privacy Policy</a></li>
-                <li><a href="terms.html" class="hover:text-white">Terms of Use</a></li>
-                <li><a href="sitemap.html" class="hover:text-white">Sitemap</a></li>
+                <li><a href="{{ route('advertise') }}" class="hover:text-white">Advertise</a></li>
+                <li><a href="{{ route('careers') }}" class="hover:text-white">Careers</a></li>
+                <li><a href="{{ route('privacy.policy') }}" class="hover:text-white">Privacy Policy</a></li>
+                <li><a href="{{ route('terms.of.use') }}" class="hover:text-white">Terms of Use</a></li>
+                <li><a href="{{ route('sitemap') }}" class="hover:text-white">Sitemap</a></li>
             </ul>
         </div>
 
