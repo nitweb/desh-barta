@@ -2,32 +2,38 @@
 @section('frontend_title', 'Sitemap – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="index.html">Home</a> / <span>Sitemap</span>
-    </nav>
+    @include('frontend.pages.partials.hero', [
+        'crumb' => 'Sitemap',
+        'kicker' => 'Explore',
+        'title' => 'Sitemap',
+        'lead' => 'Every page of DeshBarta in one place.',
+    ])
 
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Sitemap</h1>
+    <section class="pg-section pg-grid pg-3">
+        @foreach ([
+            'Main' => ['Home' => route('home'), 'Sign in' => route('login'), 'Register' => route('register')],
+            'Company' => ['About Us' => route('about.us'), 'Contact Us' => route('contact.us'), 'Advertise' => route('advertise'), 'Careers' => route('careers')],
+            'Legal' => ['Privacy Policy' => route('privacy.policy'), 'Terms of Use' => route('terms.of.use'), 'Sitemap' => route('sitemap')],
+        ] as $group => $links)
+            <div class="pg-card pg-links">
+                <span class="pg-num">0{{ $loop->iteration }}</span>
+                <h3>{{ $group }}</h3>
+                <ul>
+                    @foreach ($links as $label => $url)
+                        <li><a href="{{ $url }}">{{ $label }}<span>→</span></a></li>
+                    @endforeach
+                </ul>
+            </div>
+        @endforeach
+    </section>
 
-    <ul class="grid sm:grid-cols-3 gap-3 mt-6">
-        <li><a class="brand" href="index.html">index.html</a></li>
-        <li><a class="brand" href="category.html">category.html</a></li>
-        <li><a class="brand" href="single.html">single.html</a></li>
-        <li><a class="brand" href="video.html">video.html</a></li>
-        <li><a class="brand" href="photo.html">photo.html</a></li>
-        <li><a class="brand" href="epaper.html">epaper.html</a></li>
-        <li><a class="brand" href="search.html">search.html</a></li>
-        <li><a class="brand" href="tag.html">tag.html</a></li>
-        <li><a class="brand" href="author.html">author.html</a></li>
-        <li><a class="brand" href="archive.html">archive.html</a></li>
-        <li><a class="brand" href="weather.html">weather.html</a></li>
-        <li><a class="brand" href="markets.html">markets.html</a></li>
-        <li><a class="brand" href="about.html">about.html</a></li>
-        <li><a class="brand" href="contact.html">contact.html</a></li>
-        <li><a class="brand" href="advertise.html">advertise.html</a></li>
-        <li><a class="brand" href="privacy.html">privacy.html</a></li>
-        <li><a class="brand" href="terms.html">terms.html</a></li>
-        <li><a class="brand" href="login.html">login.html</a></li>
-        <li><a class="brand" href="404.html">404.html</a></li>
-    </ul>
+    <section class="pg-section">
+        @include('frontend.pages.partials.head', ['kicker' => 'Coming soon', 'title' => 'News sections'])
+        <ul class="pg-chips">
+            @foreach (['Bangladesh', 'Politics', 'Business', 'World', 'Sports', 'Entertainment', 'Opinion', 'Technology', 'Lifestyle', 'Video', 'Photo', 'E-Paper', 'Archive'] as $name)
+                <li>{{ $name }}</li>
+            @endforeach
+        </ul>
+    </section>
 
 @endsection

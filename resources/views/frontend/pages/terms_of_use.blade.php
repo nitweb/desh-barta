@@ -2,16 +2,25 @@
 @section('frontend_title', 'Terms of Use – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="index.html">Home</a> / <span>Terms of Use</span>
-    </nav>
+    @include('frontend.pages.partials.hero', [
+        'crumb' => 'Terms of Use',
+        'kicker' => 'Legal',
+        'title' => 'Terms of Use',
+        'lead' => 'The rules that apply when you read and use DeshBarta.',
+    ])
 
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Terms of Use</h1>
+    @include('frontend.pages.partials.legal', ['updated' => 'December 2026', 'sections' => [
+        'Acceptance of terms' => ['By using this website you agree to these terms. If you do not agree, please do not use the site.'],
+        'Use of content' => ['All text, images, video and design belong to DeshBarta Media Ltd. or its licensors.', 'Personal, non-commercial reading and link sharing are allowed', 'Republishing requires written permission', 'Automated scraping is not allowed'],
+        'User accounts' => ['You are responsible for keeping your login details safe and for activity under your account.'],
+        'Comments and submissions' => ['You are responsible for what you submit.', 'No unlawful, abusive or defamatory content', 'No content that infringes others’ rights', 'We may edit or remove submissions'],
+        'Advertising and external links' => ['We are not responsible for the content or practices of advertisers and linked websites.'],
+        'Disclaimer' => ['We work to be accurate, but the site is provided as is, without warranties. Information is not professional advice.'],
+        'Limitation of liability' => ['To the extent permitted by law, DeshBarta is not liable for losses arising from use of the site.'],
+        'Governing law' => ['These terms are governed by the laws of Bangladesh.'],
+        'Changes and contact' => ['We may revise these terms at any time. Questions can be sent to news@deshbarta.com.'],
+    ]])
 
-    <div class="prose-news max-w-3xl">
-        <p>Officials said the initiative would be rolled out in phases, beginning with the northern districts where irrigation costs remain highest. Farmers will receive subsidised solar pumps and access to a mobile advisory service offering weather alerts and market prices.</p>
-        <p>Officials said the initiative would be rolled out in phases, beginning with the northern districts where irrigation costs remain highest. Farmers will receive subsidised solar pumps and access to a mobile advisory service offering weather alerts and market prices.</p>
-        <p>Officials said the initiative would be rolled out in phases, beginning with the northern districts where irrigation costs remain highest. Farmers will receive subsidised solar pumps and access to a mobile advisory service offering weather alerts and market prices.</p>
-    </div>
+    @include('frontend.pages.partials.cta', ['title' => 'Need permission to republish?', 'text' => 'Tell us what you would like to use.', 'url' => route('contact.us'), 'label' => 'Contact us'])
 
 @endsection

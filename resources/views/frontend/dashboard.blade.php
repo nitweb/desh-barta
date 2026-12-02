@@ -40,6 +40,8 @@
         ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
     </script>
 
+    @stack('styles')
+
 </head>
 
 <body class="font-sans">
@@ -76,6 +78,8 @@
     </button>
 
     <script src="{{ asset('assets/frontend/js/main.js') }}" defer></script>
+
+    @stack('scripts')
 
 </body>
 

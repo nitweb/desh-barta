@@ -1,6 +1,6 @@
 <?php
 
-use App\Http\Controllers\frontend\FrontendController;
+use App\Http\Controllers\Frontend\FrontendController;
 use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
