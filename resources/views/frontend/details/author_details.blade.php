@@ -2,15 +2,12 @@
 @section('frontend_title', 'Staff Correspondent – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="{{ route('home') }}">Home</a> / <span>Staff Correspondent</span>
-    </nav>
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Staff Correspondent</h1>
+    @include('frontend.layouts.page_masthead', ['crumb' => 'Staff Correspondent', 'label' => 'Our writers', 'heading' => 'Staff Correspondent'])
     <div class="flex gap-5 items-center mt-6 card rounded-2xl p-6">
         <img src="https://i.pravatar.cc/160?img=12" class="w-24 h-24 rounded-full" alt="">
         <p class="muted">Covers agriculture, food security and rural economy. 1,240 articles.</p>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6 np-lead" data-infinite>
         <article data-reveal>
             <a href="{{ route('news.details') }}" class="group block">
                 <div class="img-wrap aspect-[16/9]">
@@ -165,14 +162,6 @@
             </a>
         </article>
     </div>
-    <nav class="flex justify-center gap-1.5 mt-10 text-sm" aria-label="Pagination">
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">‹</a>
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg bg-brand text-white">1</a>
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">2</a>
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">3</a>
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">…</a>
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">24</a>
-        <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">›</a>
-    </nav>
+    @include('frontend.layouts.load_more')
 
 @endsection

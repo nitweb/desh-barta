@@ -77,7 +77,7 @@
     </div>
     <div class="grid lg:grid-cols-12 gap-8">
         <div class="lg:col-span-8">
-            <div class="grid sm:grid-cols-2 gap-6">
+            <div class="grid sm:grid-cols-2 gap-6 np-lead" data-infinite>
                 <article data-reveal>
                     <a href="{{ route('news.details') }}" class="group block">
                         <div class="img-wrap aspect-[16/9]">
@@ -249,15 +249,7 @@
                     </a>
                 </article>
             </div>
-            <nav class="flex justify-center gap-1.5 mt-10 text-sm" aria-label="Pagination">
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">‹</a>
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg bg-brand text-white">1</a>
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">2</a>
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">3</a>
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">…</a>
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">24</a>
-                <a href="#" class="min-w-9 h-9 px-3 grid place-items-center rounded-lg card">›</a>
-            </nav>
+            @include('frontend.layouts.load_more')
         </div>
         <div class="lg:col-span-4">
             <aside class="space-y-6 lg:sticky lg:top-20 self-start">

@@ -1,41 +1,47 @@
-@extends('frontend.dashboard')
-@section('frontend_title', 'Sign In – DeshBarta')
-@section('frontend_contents')
+<x-guest-layout>
+    <!-- Session Status -->
+    <x-auth-session-status class="mb-4" :status="session('status')" />
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="{{ route('home') }}">Home</a> / <span>Sign In</span>
-    </nav>
-
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Sign In</h1>
-
-    <form method="POST" action="{{ route('login') }}" class="max-w-sm mx-auto my-10 card rounded-2xl p-6 space-y-3">
+    <form method="POST" action="{{ route('login') }}">
         @csrf
 
-        @if (session('status'))
-            <p class="text-sm text-emerald-600" role="status">{{ session('status') }}</p>
-        @endif
+        <!-- Email Address -->
+        <div>
+            <x-input-label for="email" :value="__('Email')" />
+            <x-text-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')" required autofocus autocomplete="username" />
+            <x-input-error :messages="$errors->get('email')" class="mt-2" />
+        </div>
 
-        <input type="email" name="email" value="{{ old('email') }}" placeholder="Email" aria-label="Email" required autofocus autocomplete="username" class="w-full border line rounded-lg px-3 py-2.5 bg-transparent">
-        @error('email')
-            <p class="text-sm text-rose-600">{{ $message }}</p>
-        @enderror
+        <!-- Password -->
+        <div class="mt-4">
+            <x-input-label for="password" :value="__('Password')" />
 
-        <input type="password" name="password" placeholder="Password" aria-label="Password" required autocomplete="current-password" class="w-full border line rounded-lg px-3 py-2.5 bg-transparent">
-        @error('password')
-            <p class="text-sm text-rose-600">{{ $message }}</p>
-        @enderror
+            <x-text-input id="password" class="block mt-1 w-full"
+                            type="password"
+                            name="password"
+                            required autocomplete="current-password" />
 
-        <label class="flex items-center gap-2 text-sm muted">
-            <input type="checkbox" name="remember" class="accent-[#9f1d2b]"> Remember me
-        </label>
+            <x-input-error :messages="$errors->get('password')" class="mt-2" />
+        </div>
 
-        <button class="w-full bg-brand text-white rounded-lg py-2.5 font-semibold">Sign In</button>
+        <!-- Remember Me -->
+        <div class="block mt-4">
+            <label for="remember_me" class="inline-flex items-center">
+                <input id="remember_me" type="checkbox" class="rounded border-gray-300 text-indigo-600 shadow-sm focus:ring-indigo-500" name="remember">
+                <span class="ms-2 text-sm text-gray-600">{{ __('Remember me') }}</span>
+            </label>
+        </div>
 
-        <p class="text-xs text-center muted">
-            No account? <a href="{{ route('register') }}" class="brand">Register</a> ·
-            <a href="{{ route('password.request') }}" class="brand">Forgot password</a>
-        </p>
+        <div class="flex items-center justify-end mt-4">
+            @if (Route::has('password.request'))
+                <a class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500" href="{{ route('password.request') }}">
+                    {{ __('Forgot your password?') }}
+                </a>
+            @endif
 
+            <x-primary-button class="ms-3">
+                {{ __('Log in') }}
+            </x-primary-button>
+        </div>
     </form>
-
-@endsection
+</x-guest-layout>

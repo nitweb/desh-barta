@@ -2,10 +2,7 @@
 @section('frontend_title', 'Markets – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="{{ route('home') }}">Home</a> / <span>Markets</span>
-    </nav>
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Markets</h1>
+    @include('frontend.layouts.page_masthead', ['crumb' => 'Markets', 'label' => 'Business', 'heading' => 'Markets'])
     <div class="grid md:grid-cols-2 gap-6 mt-6">
         <section class="card rounded-2xl p-5" aria-label="Market">
             <div class="flex justify-between items-center mb-2">
@@ -158,6 +155,10 @@
                 </li>
             </ul>
         </section>
+    </div>
+
+    <div class="np-below">
+        @include('frontend.layouts.most_read')
     </div>
 
 @endsection

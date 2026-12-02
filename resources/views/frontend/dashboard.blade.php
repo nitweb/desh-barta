@@ -40,6 +40,8 @@
         ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
     </script>
 
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/news.css') }}">
+
     @stack('styles')
 
 </head>
@@ -81,6 +83,8 @@
     </button>
 
     <script src="{{ asset('assets/frontend/js/main.js') }}" defer></script>
+
+    <script src="{{ asset('assets/frontend/js/news.js') }}" defer></script>
 
     @stack('scripts')
 

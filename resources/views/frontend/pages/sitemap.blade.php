@@ -11,7 +11,7 @@
 
     <section class="pg-section pg-grid pg-3">
         @foreach ([
-            'Main' => ['Home' => route('home'), 'Sign in' => route('login'), 'Register' => route('register')],
+            'Main' => ['Home' => route('home'), 'Search' => route('search'), 'Archive' => route('archive')],
             'Company' => ['About Us' => route('about.us'), 'Contact Us' => route('contact.us'), 'Advertise' => route('advertise'), 'Careers' => route('careers')],
             'Legal' => ['Privacy Policy' => route('privacy.policy'), 'Terms of Use' => route('terms.of.use'), 'Sitemap' => route('sitemap')],
         ] as $group => $links)

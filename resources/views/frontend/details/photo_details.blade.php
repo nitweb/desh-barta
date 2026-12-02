@@ -2,11 +2,16 @@
 @section('frontend_title', 'Photo Stories – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="{{ route('home') }}">Home</a> / <span>Photo Stories</span>
-    </nav>
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Photo Stories</h1>
-    <div class="columns-1 sm:columns-2 lg:columns-3 gap-5 mt-6">
+    @include('frontend.layouts.page_masthead', ['crumb' => 'Photo Stories', 'label' => 'In pictures', 'heading' => 'Photo Stories'])
+
+    <a href="#" class="np-hero">
+        <img src="https://picsum.photos/seed/plead/1200/600" alt="">
+        <div>
+            <p class="np-label">Photo of the day</p>
+            <h2>Winter morning on the Padma as boats set out through the fog</h2>
+        </div>
+    </a>
+    <div class="np-photos columns-1 sm:columns-2 lg:columns-3 gap-5 mt-6">
         <a href="#" class="block mb-5 break-inside-avoid">
             <div class="img-wrap">
                 <img loading="lazy" src="https://picsum.photos/seed/pp0/600/400" alt="">
@@ -79,6 +84,10 @@
             </div>
             <p class="headline text-sm font-semibold mt-2">Govt unveils Tk 14,000cr plan to modernise agriculture</p>
         </a>
+    </div>
+
+    <div class="np-below">
+        @include('frontend.layouts.most_read')
     </div>
 
 @endsection

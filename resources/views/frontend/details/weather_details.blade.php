@@ -2,10 +2,7 @@
 @section('frontend_title', 'Weather – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="{{ route('home') }}">Home</a> / <span>Weather</span>
-    </nav>
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Weather</h1>
+    @include('frontend.layouts.page_masthead', ['crumb' => 'Weather', 'label' => 'Forecast', 'heading' => 'Weather'])
     <div class="grid md:grid-cols-2 gap-6 mt-6">
         <section class="card rounded-2xl overflow-hidden shadow-sm" aria-label="Weather">
             <div class="weather-head text-white px-5 pt-5 pb-12 relative">
@@ -149,6 +146,10 @@
                 </div>
             </div>
         </section>
+    </div>
+
+    <div class="np-below">
+        @include('frontend.layouts.most_read')
     </div>
 
 @endsection

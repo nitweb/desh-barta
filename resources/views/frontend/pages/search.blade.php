@@ -2,10 +2,7 @@
 @section('frontend_title', 'Search Results – DeshBarta')
 @section('frontend_contents')
 
-    <nav class="text-xs muted mt-6" aria-label="Breadcrumb">
-        <a href="{{ route('home') }}">Home</a> / <span>Search Results</span>
-    </nav>
-    <h1 class="font-serif text-3xl font-black mt-2 pb-4 border-b line">Search Results</h1>
+    @include('frontend.layouts.page_masthead', ['crumb' => 'Search Results', 'label' => 'Find stories', 'heading' => 'Search Results'])
     <form id="pageSearch" data-endpoint="{{ asset('assets/frontend/data/search.json') }}" class="flex gap-2 mt-6 max-w-2xl card rounded-xl p-1.5">
         <input id="pageQ" name="q" type="search" placeholder="Search news…" class="flex-1 min-w-0 px-3 py-2.5 bg-transparent outline-none">
         <button class="bg-brand text-white rounded-lg px-5 font-semibold">Search</button>
