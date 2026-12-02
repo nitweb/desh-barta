@@ -6,12 +6,12 @@
             <img src="{{ asset('assets/frontend/images/logo.svg') }}" alt="DeshBarta" class="h-10 brightness-[3] grayscale">
             <p class="mt-4 leading-relaxed text-gray-400 max-w-sm">DeshBarta is an independent English-language daily delivering fearless, accurate and timely journalism from Bangladesh and beyond since 2002.</p>
             <div class="flex gap-2 mt-5">
-                <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-xs font-bold">F</a>
-                <a href="#" aria-label="X" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-xs font-bold">X</a>
-                <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-xs font-bold">Y</a>
-                <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-xs font-bold">L</a>
-                <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-xs font-bold">I</a>
-                <a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-xs font-bold">W</a>
+                <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-base"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                <a href="#" aria-label="X" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-base"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+                <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-base"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+                <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-base"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-base"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[var(--brand)] grid place-items-center text-base"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
             </div>
         </div>
 

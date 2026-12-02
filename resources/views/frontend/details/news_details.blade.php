@@ -24,10 +24,10 @@
                     </div>
                 </a>
                 <div class="flex items-center gap-2 text-xs no-print">
-                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center font-bold" aria-label="Share on Facebook">F</a>
-                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center font-bold" aria-label="Share on X">X</a>
-                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center font-bold" aria-label="Share on LinkedIn">L</a>
-                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center font-bold" aria-label="Share on WhatsApp">W</a>
+                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center text-sm" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center text-sm" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center text-sm" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                    <a href="#" class="w-8 h-8 rounded-full card grid place-items-center text-sm" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
                     <button data-copy class="px-3 h-8 rounded-full card">Copy link</button>
                     <button onclick="print()" class="px-3 h-8 rounded-full card">Print</button>
                 </div>
