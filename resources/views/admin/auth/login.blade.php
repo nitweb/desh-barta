@@ -1,49 +1,43 @@
-<x-guest-layout>
-    <!-- Session Status -->
-    <x-auth-session-status class="mb-4" :status="session('status')" />
+@extends('admin.layouts.auth')
+@section('admin_title', 'Sign In · DeshBarta Admin')
+@section('admin_auth')
 
-    <h1>Admin Login</h1>
+    <h1 class="font-serif text-2xl font-black">Welcome back</h1>
+    <p class="text-sm muted mt-1">Sign in to the DeshBarta admin panel.</p>
 
-    <form method="POST" action="{{ route('admin.login') }}">
+    @if (session('status'))
+        <p class="text-sm text-emerald-600 mt-4" role="status">{{ session('status') }}</p>
+    @endif
+
+    <form method="POST" action="{{ route('admin.login') }}" class="space-y-4 mt-8">
         @csrf
-
-        <!-- Email Address -->
         <div>
-            <x-input-label for="email" :value="__('Email')" />
-            <x-text-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')" required autofocus autocomplete="username" />
-            <x-input-error :messages="$errors->get('email')" class="mt-2" />
+            <label class="lbl" for="email">Email</label>
+            <input id="email" type="email" name="email" class="inp" required value="{{ old('email') }}" autocomplete="username" autofocus>
+            @error('email')
+                <p class="text-xs text-rose-600 mt-1">{{ $message }}</p>
+            @enderror
         </div>
 
-        <!-- Password -->
-        <div class="mt-4">
-            <x-input-label for="password" :value="__('Password')" />
-
-            <x-text-input id="password" class="block mt-1 w-full"
-                            type="password"
-                            name="password"
-                            required autocomplete="current-password" />
-
-            <x-input-error :messages="$errors->get('password')" class="mt-2" />
+        <div>
+            <div class="flex justify-between">
+                <label class="lbl" for="pw">Password</label>
+                <a href="{{ route('admin.password.request') }}" class="text-xs brand font-semibold">Forgot?</a>
+            </div>
+            <div class="relative">
+                <input id="pw" type="password" name="password" class="inp !pr-10" required autocomplete="current-password">
+                <button type="button" data-pw="pw" class="absolute right-3 top-1/2 -translate-y-1/2 muted" aria-label="Show password"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+            @error('password')
+                <p class="text-xs text-rose-600 mt-1">{{ $message }}</p>
+            @enderror
         </div>
 
-        <!-- Remember Me -->
-        <div class="block mt-4">
-            <label for="remember_me" class="inline-flex items-center">
-                <input id="remember_me" type="checkbox" class="rounded border-gray-300 text-indigo-600 shadow-sm focus:ring-indigo-500" name="remember">
-                <span class="ms-2 text-sm text-gray-600">{{ __('Remember me') }}</span>
-            </label>
-        </div>
+        <label class="flex items-center gap-2 text-sm">
+            <input type="checkbox" name="remember" class="accent-[#9f1d2b]"> Remember me
+        </label>
 
-        <div class="flex items-center justify-end mt-4">
-            @if (Route::has('admin.password.request'))
-                <a class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500" href="{{ route('admin.password.request') }}">
-                    {{ __('Forgot your password?') }}
-                </a>
-            @endif
-
-            <x-primary-button class="ms-3">
-                {{ __('Log in') }}
-            </x-primary-button>
-        </div>
+        <button class="btn btn-primary w-full !py-3">Sign In</button>
     </form>
-</x-guest-layout>
+
+@endsection
